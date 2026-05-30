@@ -1,0 +1,14 @@
+2026-05-30 14:16:30,995 - pipeline - INFO - 添加任务: data_cleaning_1
+2026-05-30 14:16:30,995 - pipeline - INFO - 添加任务: feature_extraction_1
+2026-05-30 14:16:30,995 - pipeline - INFO - 添加任务: numerical_computation_1
+2026-05-30 14:16:30,996 - pipeline - INFO - 添加任务: visualization_1
+2026-05-30 14:16:30,996 - pipeline - INFO - 开始并行执行流水线, 最大并行数: 2
+2026-05-30 14:16:31,006 - pipeline - INFO - 开始执行任务: data_cleaning_1
+2026-05-30 14:16:31,007 - pipeline - INFO - 开始执行任务: feature_extraction_1
+2026-05-30 14:16:31,024 - pipeline - INFO - 任务 data_cleaning_1 执行完成, 耗时: 0.02s
+2026-05-30 14:16:31,024 - pipeline - INFO - 开始执行任务: numerical_computation_1
+2026-05-30 14:16:31,051 - pipeline - INFO - 任务 numerical_computation_1 执行完成, 耗时: 0.03s
+2026-05-30 14:16:31,051 - pipeline - INFO - 开始执行任务: visualization_1
+2026-05-30 14:16:36,335 - pipeline - INFO - 任务 feature_extraction_1 执行完成, 耗时: 5.33s
+2026-05-30 14:16:36,518 - pipeline - INFO - 任务 visualization_1 执行完成, 耗时: 5.47s
+2026-05-30 14:16:37,042 - pipeline - INFO - 任务报告已生成: reports\pipeline_report_demo_pipeline_20260530_141637.html

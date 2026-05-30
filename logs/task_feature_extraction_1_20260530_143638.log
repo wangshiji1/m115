@@ -1,0 +1,8 @@
+2026-05-30 14:36:38,977 - [ThreadPoolExecutor-0_1] - INFO - 开始执行阶段: statistical_features
+2026-05-30 14:36:38,993 - [ThreadPoolExecutor-0_1] - INFO - 阶段 statistical_features 执行完成, 耗时: 0.02s
+2026-05-30 14:36:38,994 - [ThreadPoolExecutor-0_1] - INFO - 开始执行阶段: polynomial_features
+2026-05-30 14:36:39,000 - [ThreadPoolExecutor-0_1] - INFO - 阶段 polynomial_features 执行完成, 耗时: 0.01s
+2026-05-30 14:36:39,000 - [ThreadPoolExecutor-0_1] - INFO - 开始执行阶段: interaction_features
+2026-05-30 14:36:48,082 - [ThreadPoolExecutor-0_1] - INFO - 阶段 interaction_features 执行完成, 耗时: 9.08s
+2026-05-30 14:36:48,082 - [ThreadPoolExecutor-0_1] - INFO - 开始执行阶段: rolling_features
+2026-05-30 14:36:48,152 - [ThreadPoolExecutor-0_1] - INFO - 阶段 rolling_features 执行完成, 耗时: 0.07s

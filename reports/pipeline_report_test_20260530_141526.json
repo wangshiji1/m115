@@ -1,0 +1,51 @@
+{
+  "pipeline_name": "test",
+  "start_time": "2026-05-30T14:15:25.022039",
+  "end_time": "2026-05-30T14:15:25.039703",
+  "total_duration": 0.017664194107055664,
+  "total_tasks": 1,
+  "successful_tasks": 1,
+  "failed_tasks": 0,
+  "resource_usage": {
+    "duration": 0.017664194107055664,
+    "samples_collected": 1,
+    "cpu": {
+      "avg": 0.0,
+      "max": 0.0,
+      "min": 0.0
+    },
+    "memory_percent": {
+      "avg": 75.7,
+      "max": 75.7,
+      "min": 75.7
+    },
+    "memory_mb": {
+      "avg": 24381.7578125,
+      "max": 24381.7578125,
+      "min": 24381.7578125
+    },
+    "disk_total_read_mb": 0.0,
+    "disk_total_write_mb": 0.00390625,
+    "network_total_sent_mb": 0.0,
+    "network_total_recv_mb": 0.0
+  },
+  "task_results": [
+    {
+      "task_name": "test_task",
+      "success": true,
+      "duration": 0.006555318832397461,
+      "summary": {
+        "task_name": "test_task",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.006555318832397461,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.0015103816986083984,
+            "metrics": {
+              "rows": 1000,
+              "columns": 5,
+              "missing_values": 

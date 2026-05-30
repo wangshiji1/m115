@@ -1,0 +1,15 @@
+2026-05-30 14:25:11,857 - [MainThread] - pipeline - INFO - 添加任务: test_task
+2026-05-30 14:25:11,858 - [MainThread] - pipeline - INFO - 开始顺序执行流水线
+2026-05-30 14:25:11,869 - [MainThread] - pipeline - INFO - 开始执行任务: test_task
+2026-05-30 14:25:11,869 - [MainThread] - task.test_task - INFO - 开始执行阶段: load_data
+2026-05-30 14:25:11,871 - [MainThread] - task.test_task - INFO - 阶段 load_data 执行完成, 耗时: 0.00s
+2026-05-30 14:25:11,871 - [MainThread] - task.test_task - INFO - 开始执行阶段: handle_missing
+2026-05-30 14:25:11,873 - [MainThread] - task.test_task - INFO - 阶段 handle_missing 执行完成, 耗时: 0.00s
+2026-05-30 14:25:11,873 - [MainThread] - task.test_task - INFO - 开始执行阶段: remove_duplicates
+2026-05-30 14:25:11,874 - [MainThread] - task.test_task - INFO - 阶段 remove_duplicates 执行完成, 耗时: 0.00s
+2026-05-30 14:25:11,874 - [MainThread] - task.test_task - INFO - 开始执行阶段: handle_outliers
+2026-05-30 14:25:11,876 - [MainThread] - task.test_task - INFO - 阶段 handle_outliers 执行完成, 耗时: 0.00s
+2026-05-30 14:25:11,876 - [MainThread] - task.test_task - INFO - 开始执行阶段: normalize
+2026-05-30 14:25:11,878 - [MainThread] - task.test_task - INFO - 阶段 normalize 执行完成, 耗时: 0.00s
+2026-05-30 14:25:11,878 - [MainThread] - pipeline - INFO - 任务 test_task 执行完成, 耗时: 0.01s
+2026-05-30 14:25:12,877 - [MainThread] - pipeline - INFO - 任务报告已生成: reports\pipeline_report_test_threadsafe_20260530_142512.html

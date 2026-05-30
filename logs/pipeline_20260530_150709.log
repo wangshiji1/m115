@@ -1,0 +1,15 @@
+2026-05-30 15:07:09,546 - [MainThread] - task.timeout_task - INFO - 开始执行阶段: load_data
+2026-05-30 15:07:09,546 - [MainThread] - task.timeout_task - INFO - 任务 timeout_task 获取资源配额
+2026-05-30 15:07:09,548 - [MainThread] - task.timeout_task - INFO - 阶段 load_data 执行完成, 耗时: 0.00s
+2026-05-30 15:07:09,548 - [MainThread] - task.timeout_task - INFO - 开始执行阶段: handle_missing
+2026-05-30 15:07:09,548 - [MainThread] - task.timeout_task - INFO - 任务 timeout_task 获取资源配额
+2026-05-30 15:07:09,551 - [MainThread] - task.timeout_task - INFO - 阶段 handle_missing 执行完成, 耗时: 0.00s
+2026-05-30 15:07:09,551 - [MainThread] - task.timeout_task - INFO - 开始执行阶段: remove_duplicates
+2026-05-30 15:07:09,551 - [MainThread] - task.timeout_task - INFO - 任务 timeout_task 获取资源配额
+2026-05-30 15:07:09,563 - [MainThread] - task.timeout_task - INFO - 阶段 remove_duplicates 执行完成, 耗时: 0.01s
+2026-05-30 15:07:09,563 - [MainThread] - task.timeout_task - INFO - 开始执行阶段: handle_outliers
+2026-05-30 15:07:09,563 - [MainThread] - task.timeout_task - INFO - 任务 timeout_task 获取资源配额
+2026-05-30 15:07:09,566 - [MainThread] - task.timeout_task - INFO - 阶段 handle_outliers 执行完成, 耗时: 0.00s
+2026-05-30 15:07:09,566 - [MainThread] - task.timeout_task - INFO - 开始执行阶段: normalize
+2026-05-30 15:07:09,566 - [MainThread] - task.timeout_task - INFO - 任务 timeout_task 获取资源配额
+2026-05-30 15:07:09,568 - [MainThread] - task.timeout_task - INFO - 阶段 normalize 执行完成, 耗时: 0.00s

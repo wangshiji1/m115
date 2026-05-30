@@ -1,0 +1,30 @@
+2026-05-30 14:25:12,892 - [ThreadPoolExecutor-0_0] - task.parallel_task_0 - INFO - 开始执行阶段: load_data
+2026-05-30 14:25:12,893 - [ThreadPoolExecutor-0_1] - task.parallel_task_1 - INFO - 开始执行阶段: load_data
+2026-05-30 14:25:12,893 - [ThreadPoolExecutor-0_2] - task.parallel_task_2 - INFO - 开始执行阶段: load_data
+2026-05-30 14:25:12,894 - [ThreadPoolExecutor-0_0] - task.parallel_task_0 - INFO - 阶段 load_data 执行完成, 耗时: 0.00s
+2026-05-30 14:25:12,894 - [ThreadPoolExecutor-0_1] - task.parallel_task_1 - INFO - 阶段 load_data 执行完成, 耗时: 0.00s
+2026-05-30 14:25:12,894 - [ThreadPoolExecutor-0_1] - task.parallel_task_1 - INFO - 开始执行阶段: handle_missing
+2026-05-30 14:25:12,894 - [ThreadPoolExecutor-0_0] - task.parallel_task_0 - INFO - 开始执行阶段: handle_missing
+2026-05-30 14:25:12,897 - [ThreadPoolExecutor-0_2] - task.parallel_task_2 - INFO - 阶段 load_data 执行完成, 耗时: 0.00s
+2026-05-30 14:25:12,898 - [ThreadPoolExecutor-0_0] - task.parallel_task_0 - INFO - 阶段 handle_missing 执行完成, 耗时: 0.00s
+2026-05-30 14:25:12,898 - [ThreadPoolExecutor-0_0] - task.parallel_task_0 - INFO - 开始执行阶段: remove_duplicates
+2026-05-30 14:25:12,899 - [ThreadPoolExecutor-0_2] - task.parallel_task_2 - INFO - 开始执行阶段: handle_missing
+2026-05-30 14:25:12,901 - [ThreadPoolExecutor-0_1] - task.parallel_task_1 - INFO - 阶段 handle_missing 执行完成, 耗时: 0.01s
+2026-05-30 14:25:12,901 - [ThreadPoolExecutor-0_1] - task.parallel_task_1 - INFO - 开始执行阶段: remove_duplicates
+2026-05-30 14:25:12,902 - [ThreadPoolExecutor-0_2] - task.parallel_task_2 - INFO - 阶段 handle_missing 执行完成, 耗时: 0.00s
+2026-05-30 14:25:12,902 - [ThreadPoolExecutor-0_2] - task.parallel_task_2 - INFO - 开始执行阶段: remove_duplicates
+2026-05-30 14:25:12,903 - [ThreadPoolExecutor-0_0] - task.parallel_task_0 - INFO - 阶段 remove_duplicates 执行完成, 耗时: 0.01s
+2026-05-30 14:25:12,903 - [ThreadPoolExecutor-0_0] - task.parallel_task_0 - INFO - 开始执行阶段: handle_outliers
+2026-05-30 14:25:12,906 - [ThreadPoolExecutor-0_1] - task.parallel_task_1 - INFO - 阶段 remove_duplicates 执行完成, 耗时: 0.00s
+2026-05-30 14:25:12,906 - [ThreadPoolExecutor-0_1] - task.parallel_task_1 - INFO - 开始执行阶段: handle_outliers
+2026-05-30 14:25:12,906 - [ThreadPoolExecutor-0_2] - task.parallel_task_2 - INFO - 阶段 remove_duplicates 执行完成, 耗时: 0.00s
+2026-05-30 14:25:12,907 - [ThreadPoolExecutor-0_2] - task.parallel_task_2 - INFO - 开始执行阶段: handle_outliers
+2026-05-30 14:25:12,913 - [ThreadPoolExecutor-0_0] - task.parallel_task_0 - INFO - 阶段 handle_outliers 执行完成, 耗时: 0.01s
+2026-05-30 14:25:12,913 - [ThreadPoolExecutor-0_0] - task.parallel_task_0 - INFO - 开始执行阶段: normalize
+2026-05-30 14:25:12,916 - [ThreadPoolExecutor-0_0] - task.parallel_task_0 - INFO - 阶段 normalize 执行完成, 耗时: 0.00s
+2026-05-30 14:25:12,916 - [ThreadPoolExecutor-0_1] - task.parallel_task_1 - INFO - 阶段 handle_outliers 执行完成, 耗时: 0.01s
+2026-05-30 14:25:12,917 - [ThreadPoolExecutor-0_1] - task.parallel_task_1 - INFO - 开始执行阶段: normalize
+2026-05-30 14:25:12,919 - [ThreadPoolExecutor-0_2] - task.parallel_task_2 - INFO - 阶段 handle_outliers 执行完成, 耗时: 0.01s
+2026-05-30 14:25:12,919 - [ThreadPoolExecutor-0_2] - task.parallel_task_2 - INFO - 开始执行阶段: normalize
+2026-05-30 14:25:12,919 - [ThreadPoolExecutor-0_1] - task.parallel_task_1 - INFO - 阶段 normalize 执行完成, 耗时: 0.00s
+2026-05-30 14:25:12,921 - [ThreadPoolExecutor-0_2] - task.parallel_task_2 - INFO - 阶段 normalize 执行完成, 耗时: 0.00s

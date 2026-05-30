@@ -1,0 +1,292 @@
+{
+  "pipeline_name": "demo_pipeline",
+  "start_time": "2026-05-30T14:36:38.961900",
+  "end_time": "2026-05-30T14:36:48.152367",
+  "total_duration": 9.19046664237976,
+  "total_tasks": 4,
+  "successful_tasks": 4,
+  "failed_tasks": 0,
+  "resource_usage": {
+    "duration": 9.19046664237976,
+    "samples_collected": 10,
+    "cpu": {
+      "avg": 42.87,
+      "max": 60.4,
+      "min": 0.0
+    },
+    "memory_percent": {
+      "avg": 88.07000000000001,
+      "max": 88.4,
+      "min": 87.8
+    },
+    "memory_mb": {
+      "avg": 28351.109765625,
+      "max": 28471.21484375,
+      "min": 28273.01953125
+    },
+    "disk_total_read_mb": 17.8046875,
+    "disk_total_write_mb": 8.55078125,
+    "network_total_sent_mb": 0.33826541900634766,
+    "network_total_recv_mb": 7.531998634338379
+  },
+  "task_results": [
+    {
+      "task_name": "data_cleaning_1",
+      "success": true,
+      "duration": 0.04307746887207031,
+      "summary": {
+        "task_name": "data_cleaning_1",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.042571067810058594,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.002941608428955078,
+            "metrics": {
+              "rows": 1000,
+              "columns": 5,
+              "missing_values": 0,
+              "memory_mb": 0.04,
+              "load_mode": "generated"
+            }
+          },
+          {
+            "name": "handle_missing",
+            "success": true,
+            "duration": 0.007478952407836914,
+            "metrics": {
+              "initial_missing": 0,
+              "final_missing": 0,
+              "filled_count": 0
+            }
+          },
+          {
+            "name": "remove_duplicates",
+            "success": true,
+            "duration": 0.0065534114837646484,
+            "metrics": {
+              "initial_rows": 1000,
+              "final_rows": 1000,
+              "removed_duplicates": 0
+            }
+          },
+          {
+            "name": "handle_outliers",
+            "success": true,
+            "duration": 0.009917497634887695,
+            "metrics": {
+              "outliers_handled": 14,
+              "outlier_threshold": 3.0
+            }
+          },
+          {
+            "name": "normalize",
+            "success": true,
+            "duration": 0.015679597854614258,
+            "metrics": {
+              "normalized_columns": 5,
+              "final_shape": [
+                1000,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "task_name": "numerical_computation_1",
+      "success": true,
+      "duration": 0.011113882064819336,
+      "summary": {
+        "task_name": "numerical_computation_1",
+        "total_stages": 4,
+        "successful_stages": 4,
+        "failed_stages": 0,
+        "total_duration": 0.007719993591308594,
+        "stage_details": [
+          {
+            "name": "descriptive_stats",
+            "success": true,
+            "duration": 0.0028526782989501953,
+            "metrics": {
+              "columns_analyzed": 5,
+              "operations_performed": [
+                "sum",
+                "mean",
+                "std"
+              ]
+            }
+          },
+          {
+            "name": "correlation_analysis",
+            "success": true,
+            "duration": 0.002044677734375,
+            "metrics": {
+              "correlation_matrix_shape": [
+                5,
+                5
+              ],
+              "high_correlation_pairs": 0
+            }
+          },
+          {
+            "name": "matrix_operations",
+            "success": true,
+            "duration": 0.0,
+            "metrics": {
+              "covariance_matrix_shape": [
+                5,
+                5
+              ],
+              "eigenvalues_count": 5,
+              "explained_variance_top3": [
+                0.22300054786180087,
+                0.20971129012641931,
+                0.1965512002145218
+              ],
+              "cumulative_variance_95pc": 5
+            }
+          },
+          {
+            "name": "aggregation",
+            "success": true,
+            "duration": 0.0028226375579833984,
+            "metrics": {
+              "aggregated_columns": 5,
+              "total_values_computed": 15
+            }
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "task_name": "visualization_1",
+      "success": true,
+      "duration": 7.541691780090332,
+      "summary": {
+        "task_name": "visualization_1",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 7.540684461593628,
+        "stage_details": [
+          {
+            "name": "setup_style",
+            "success": true,
+            "duration": 0.0010077953338623047,
+            "metrics": {
+              "style": "seaborn-v0_8",
+              "dpi": 150,
+              "output_dir": "output"
+            }
+          },
+          {
+            "name": "distribution_plots",
+            "success": true,
+            "duration": 1.1380136013031006,
+            "metrics": {
+              "distribution_plots": [
+                "distributions",
+                "boxplots"
+              ],
+              "columns_visualized": 5
+            }
+          },
+          {
+            "name": "correlation_plots",
+            "success": true,
+            "duration": 0.3946077823638916,
+            "metrics": {
+              "correlation_plots": [
+                "correlation_heatmap"
+              ],
+              "correlation_matrix_shape": [
+                5,
+                5
+              ]
+            }
+          },
+          {
+            "name": "relationship_plots",
+            "success": true,
+            "duration": 0.6972494125366211,
+            "metrics": {
+              "relationship_plots": [
+                "scatter_plots"
+              ]
+            }
+          },
+          {
+            "name": "summary_plots",
+            "success": true,
+            "duration": 5.309805870056152,
+            "metrics": {
+              "summary_plots": [
+                "pairplot"
+              ],
+              "total_figures_generated": 5
+            }
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "task_name": "feature_extraction_1",
+      "success": true,
+      "duration": 9.175149202346802,
+      "summary": {
+        "task_name": "feature_extraction_1",
+        "total_stages": 4,
+        "successful_stages": 4,
+        "failed_stages": 0,
+        "total_duration": 9.174142360687256,
+        "stage_details": [
+          {
+            "name": "statistical_features",
+            "success": true,
+            "duration": 0.015967130661010742,
+            "metrics": {
+              "statistical_features_added": 25,
+              "total_columns": 30
+            }
+          },
+          {
+            "name": "polynomial_features",
+            "success": true,
+            "duration": 0.005887746810913086,
+            "metrics": {
+              "polynomial_features_added": 30,
+              "polynomial_degree": 2,
+              "total_columns": 60
+            }
+          },
+          {
+            "name": "interaction_features",
+            "success": true,
+            "duration": 9.082446575164795,
+            "metrics": {
+              "interaction_features_added": 3540,
+              "total_columns": 3600
+            }
+          },
+          {
+            "name": "rolling_features",
+            "success": true,
+            "duration": 0.06984090805053711,
+            "metrics": {
+              "features_added": 0
+            }
+          }
+        ]
+      },
+      "error": null
+    }
+  ]
+}

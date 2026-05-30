@@ -1,0 +1,123 @@
+{
+  "pipeline_name": "retry_test",
+  "start_time": "2026-05-30T15:07:08.512450",
+  "end_time": "2026-05-30T15:07:08.531262",
+  "total_duration": 0.018811702728271484,
+  "total_tasks": 1,
+  "successful_tasks": 1,
+  "failed_tasks": 0,
+  "total_retries": 0,
+  "total_resource_violations": 0,
+  "resource_usage": {
+    "duration": 0.018811702728271484,
+    "samples_collected": 1,
+    "cpu": {
+      "avg": 0.0,
+      "max": 0.0,
+      "min": 0.0
+    },
+    "memory_percent": {
+      "avg": 80.4,
+      "max": 80.4,
+      "min": 80.4
+    },
+    "memory_mb": {
+      "avg": 25882.51953125,
+      "max": 25882.51953125,
+      "min": 25882.51953125
+    },
+    "disk_total_read_mb": 0.0,
+    "disk_total_write_mb": 0.0,
+    "network_total_sent_mb": 0.0,
+    "network_total_recv_mb": 0.0
+  },
+  "resource_violations": [],
+  "task_results": [
+    {
+      "task_name": "retry_task",
+      "success": true,
+      "duration": 0.010294675827026367,
+      "summary": {
+        "task_name": "retry_task",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.009296178817749023,
+        "total_retries": 0,
+        "timed_out_stages": 0,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.0,
+            "metrics": {
+              "rows": 1000,
+              "columns": 5,
+              "missing_values": 0,
+              "memory_mb": 0.04,
+              "load_mode": "generated"
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "handle_missing",
+            "success": true,
+            "duration": 0.0015177726745605469,
+            "metrics": {
+              "initial_missing": 0,
+              "final_missing": 0,
+              "filled_count": 0
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "remove_duplicates",
+            "success": true,
+            "duration": 0.0037775039672851562,
+            "metrics": {
+              "initial_rows": 1000,
+              "final_rows": 1000,
+              "removed_duplicates": 0
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "handle_outliers",
+            "success": true,
+            "duration": 0.002003192901611328,
+            "metrics": {
+              "outliers_handled": 12,
+              "outlier_threshold": 3.0
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "normalize",
+            "success": true,
+            "duration": 0.001997709274291992,
+            "metrics": {
+              "normalized_columns": 5,
+              "final_shape": [
+                1000,
+                5
+              ]
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          }
+        ]
+      },
+      "error": null,
+      "resource_violations": 0
+    }
+  ]
+}

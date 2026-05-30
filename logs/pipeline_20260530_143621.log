@@ -1,0 +1,10 @@
+2026-05-30 14:36:21,831 - [MainThread] - task.hdf5_direct - INFO - 开始执行阶段: load_data
+2026-05-30 14:36:21,846 - [MainThread] - task.hdf5_direct - INFO - 阶段 load_data 执行完成, 耗时: 0.01s
+2026-05-30 14:36:21,846 - [MainThread] - task.hdf5_direct - INFO - 开始执行阶段: handle_missing
+2026-05-30 14:36:21,855 - [MainThread] - task.hdf5_direct - INFO - 阶段 handle_missing 执行完成, 耗时: 0.01s
+2026-05-30 14:36:21,855 - [MainThread] - task.hdf5_direct - INFO - 开始执行阶段: remove_duplicates
+2026-05-30 14:36:21,868 - [MainThread] - task.hdf5_direct - INFO - 阶段 remove_duplicates 执行完成, 耗时: 0.01s
+2026-05-30 14:36:21,869 - [MainThread] - task.hdf5_direct - INFO - 开始执行阶段: handle_outliers
+2026-05-30 14:36:21,880 - [MainThread] - task.hdf5_direct - INFO - 阶段 handle_outliers 执行完成, 耗时: 0.01s
+2026-05-30 14:36:21,880 - [MainThread] - task.hdf5_direct - INFO - 开始执行阶段: normalize
+2026-05-30 14:36:21,892 - [MainThread] - task.hdf5_direct - INFO - 阶段 normalize 执行完成, 耗时: 0.01s

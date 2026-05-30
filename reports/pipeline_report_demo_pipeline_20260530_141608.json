@@ -1,0 +1,121 @@
+{
+  "pipeline_name": "demo_pipeline",
+  "start_time": "2026-05-30T14:16:07.090903",
+  "end_time": "2026-05-30T14:16:07.115121",
+  "total_duration": 0.024217605590820312,
+  "total_tasks": 4,
+  "successful_tasks": 1,
+  "failed_tasks": 3,
+  "resource_usage": {
+    "duration": 0.024217605590820312,
+    "samples_collected": 1,
+    "cpu": {
+      "avg": 100.0,
+      "max": 100.0,
+      "min": 100.0
+    },
+    "memory_percent": {
+      "avg": 75.9,
+      "max": 75.9,
+      "min": 75.9
+    },
+    "memory_mb": {
+      "avg": 24438.8125,
+      "max": 24438.8125,
+      "min": 24438.8125
+    },
+    "disk_total_read_mb": 0.0,
+    "disk_total_write_mb": 0.0,
+    "network_total_sent_mb": 0.0,
+    "network_total_recv_mb": 0.0
+  },
+  "task_results": [
+    {
+      "task_name": "feature_extraction_1",
+      "success": false,
+      "duration": 0.004656076431274414,
+      "summary": {},
+      "error": "阶段 statistical_features 执行失败: 'NoneType' object has no attribute 'copy'"
+    },
+    {
+      "task_name": "numerical_computation_1",
+      "success": false,
+      "duration": 0.0014271736145019531,
+      "summary": {},
+      "error": "阶段 descriptive_stats 执行失败: 'NoneType' object has no attribute 'copy'"
+    },
+    {
+      "task_name": "data_cleaning_1",
+      "success": true,
+      "duration": 0.010632038116455078,
+      "summary": {
+        "task_name": "data_cleaning_1",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.009622812271118164,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.0005223751068115234,
+            "metrics": {
+              "rows": 1000,
+              "columns": 5,
+              "missing_values": 0
+            }
+          },
+          {
+            "name": "handle_missing",
+            "success": true,
+            "duration": 0.002003908157348633,
+            "metrics": {
+              "initial_missing": 0,
+              "final_missing": 0,
+              "filled_count": 0
+            }
+          },
+          {
+            "name": "remove_duplicates",
+            "success": true,
+            "duration": 0.0009996891021728516,
+            "metrics": {
+              "initial_rows": 1000,
+              "final_rows": 1000,
+              "removed_duplicates": 0
+            }
+          },
+          {
+            "name": "handle_outliers",
+            "success": true,
+            "duration": 0.0040819644927978516,
+            "metrics": {
+              "outliers_handled": 15,
+              "outlier_threshold": 3.0
+            }
+          },
+          {
+            "name": "normalize",
+            "success": true,
+            "duration": 0.0020148754119873047,
+            "metrics": {
+              "normalized_columns": 5,
+              "final_shape": [
+                1000,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "task_name": "visualization_1",
+      "success": false,
+      "duration": 0.0019931793212890625,
+      "summary": {},
+      "error": "阶段 distribution_plots 执行失败: 'NoneType' object has no attribute 'select_dtypes'"
+    }
+  ]
+}

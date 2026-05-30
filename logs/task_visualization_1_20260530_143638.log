@@ -1,0 +1,10 @@
+2026-05-30 14:36:39,031 - [ThreadPoolExecutor-0_0] - INFO - 开始执行阶段: setup_style
+2026-05-30 14:36:39,032 - [ThreadPoolExecutor-0_0] - INFO - 阶段 setup_style 执行完成, 耗时: 0.00s
+2026-05-30 14:36:39,033 - [ThreadPoolExecutor-0_0] - INFO - 开始执行阶段: distribution_plots
+2026-05-30 14:36:40,171 - [ThreadPoolExecutor-0_0] - INFO - 阶段 distribution_plots 执行完成, 耗时: 1.14s
+2026-05-30 14:36:40,171 - [ThreadPoolExecutor-0_0] - INFO - 开始执行阶段: correlation_plots
+2026-05-30 14:36:40,566 - [ThreadPoolExecutor-0_0] - INFO - 阶段 correlation_plots 执行完成, 耗时: 0.39s
+2026-05-30 14:36:40,566 - [ThreadPoolExecutor-0_0] - INFO - 开始执行阶段: relationship_plots
+2026-05-30 14:36:41,263 - [ThreadPoolExecutor-0_0] - INFO - 阶段 relationship_plots 执行完成, 耗时: 0.70s
+2026-05-30 14:36:41,263 - [ThreadPoolExecutor-0_0] - INFO - 开始执行阶段: summary_plots
+2026-05-30 14:36:46,573 - [ThreadPoolExecutor-0_0] - INFO - 阶段 summary_plots 执行完成, 耗时: 5.31s

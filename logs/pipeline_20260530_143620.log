@@ -1,0 +1,11 @@
+2026-05-30 14:36:20,794 - [MainThread] - pipeline - INFO - 添加任务: hdf5_streaming
+2026-05-30 14:36:20,794 - [MainThread] - pipeline - INFO - 开始顺序执行流水线
+2026-05-30 14:36:20,809 - [MainThread] - pipeline - INFO - 开始执行任务: hdf5_streaming
+2026-05-30 14:36:20,810 - [MainThread] - task.hdf5_streaming - INFO - 开始执行阶段: load_data_streaming
+2026-05-30 14:36:20,833 - [MainThread] - task.hdf5_streaming - INFO - 阶段 load_data_streaming 执行完成, 耗时: 0.02s
+2026-05-30 14:36:20,833 - [MainThread] - task.hdf5_streaming - INFO - 开始执行阶段: process_streaming
+2026-05-30 14:36:20,881 - [MainThread] - task.hdf5_streaming - INFO - 阶段 process_streaming 执行完成, 耗时: 0.05s
+2026-05-30 14:36:20,882 - [MainThread] - task.hdf5_streaming - INFO - 开始执行阶段: save_streaming
+2026-05-30 14:36:20,882 - [MainThread] - task.hdf5_streaming - INFO - 阶段 save_streaming 执行完成, 耗时: 0.00s
+2026-05-30 14:36:20,882 - [MainThread] - pipeline - INFO - 任务 hdf5_streaming 执行完成, 耗时: 0.07s
+2026-05-30 14:36:21,820 - [MainThread] - pipeline - INFO - 任务报告已生成: reports\pipeline_report_hdf5_streaming_test_20260530_143621.html

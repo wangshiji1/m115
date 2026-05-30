@@ -1,0 +1,295 @@
+{
+  "pipeline_name": "comprehensive_test",
+  "start_time": "2026-05-30T15:07:11.586896",
+  "end_time": "2026-05-30T15:07:11.664660",
+  "total_duration": 0.07776379585266113,
+  "total_tasks": 3,
+  "successful_tasks": 3,
+  "failed_tasks": 0,
+  "total_retries": 0,
+  "total_resource_violations": 0,
+  "resource_usage": {
+    "duration": 0.07776379585266113,
+    "samples_collected": 1,
+    "cpu": {
+      "avg": 0.0,
+      "max": 0.0,
+      "min": 0.0
+    },
+    "memory_percent": {
+      "avg": 80.6,
+      "max": 80.6,
+      "min": 80.6
+    },
+    "memory_mb": {
+      "avg": 25936.4453125,
+      "max": 25936.4453125,
+      "min": 25936.4453125
+    },
+    "disk_total_read_mb": 0.0,
+    "disk_total_write_mb": 0.0,
+    "network_total_sent_mb": 0.0,
+    "network_total_recv_mb": 0.0
+  },
+  "resource_violations": [],
+  "task_results": [
+    {
+      "task_name": "comp_task_1",
+      "success": true,
+      "duration": 0.051674604415893555,
+      "summary": {
+        "task_name": "comp_task_1",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.0469515323638916,
+        "total_retries": 0,
+        "timed_out_stages": 0,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.005672454833984375,
+            "metrics": {
+              "rows": 1000,
+              "columns": 5,
+              "missing_values": 0,
+              "memory_mb": 0.04,
+              "load_mode": "generated"
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "handle_missing",
+            "success": true,
+            "duration": 0.009845495223999023,
+            "metrics": {
+              "initial_missing": 0,
+              "final_missing": 0,
+              "filled_count": 0
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "remove_duplicates",
+            "success": true,
+            "duration": 0.0030107498168945312,
+            "metrics": {
+              "initial_rows": 1000,
+              "final_rows": 1000,
+              "removed_duplicates": 0
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "handle_outliers",
+            "success": true,
+            "duration": 0.011741399765014648,
+            "metrics": {
+              "outliers_handled": 15,
+              "outlier_threshold": 3.0
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "normalize",
+            "success": true,
+            "duration": 0.016681432723999023,
+            "metrics": {
+              "normalized_columns": 5,
+              "final_shape": [
+                1000,
+                5
+              ]
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          }
+        ]
+      },
+      "error": null,
+      "resource_violations": 0
+    },
+    {
+      "task_name": "comp_task_0",
+      "success": true,
+      "duration": 0.05821800231933594,
+      "summary": {
+        "task_name": "comp_task_0",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.05486702919006348,
+        "total_retries": 0,
+        "timed_out_stages": 0,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.0045032501220703125,
+            "metrics": {
+              "rows": 1000,
+              "columns": 5,
+              "missing_values": 0,
+              "memory_mb": 0.04,
+              "load_mode": "generated"
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "handle_missing",
+            "success": true,
+            "duration": 0.009876489639282227,
+            "metrics": {
+              "initial_missing": 0,
+              "final_missing": 0,
+              "filled_count": 0
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "remove_duplicates",
+            "success": true,
+            "duration": 0.009226083755493164,
+            "metrics": {
+              "initial_rows": 1000,
+              "final_rows": 1000,
+              "removed_duplicates": 0
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "handle_outliers",
+            "success": true,
+            "duration": 0.025723695755004883,
+            "metrics": {
+              "outliers_handled": 13,
+              "outlier_threshold": 3.0
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "normalize",
+            "success": true,
+            "duration": 0.005537509918212891,
+            "metrics": {
+              "normalized_columns": 5,
+              "final_shape": [
+                1000,
+                5
+              ]
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          }
+        ]
+      },
+      "error": null,
+      "resource_violations": 0
+    },
+    {
+      "task_name": "comp_task_2",
+      "success": true,
+      "duration": 0.06368327140808105,
+      "summary": {
+        "task_name": "comp_task_2",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.06153678894042969,
+        "total_retries": 0,
+        "timed_out_stages": 0,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.002501249313354492,
+            "metrics": {
+              "rows": 1000,
+              "columns": 5,
+              "missing_values": 0,
+              "memory_mb": 0.04,
+              "load_mode": "generated"
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "handle_missing",
+            "success": true,
+            "duration": 0.010911226272583008,
+            "metrics": {
+              "initial_missing": 0,
+              "final_missing": 0,
+              "filled_count": 0
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "remove_duplicates",
+            "success": true,
+            "duration": 0.010238885879516602,
+            "metrics": {
+              "initial_rows": 1000,
+              "final_rows": 1000,
+              "removed_duplicates": 0
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "handle_outliers",
+            "success": true,
+            "duration": 0.02639293670654297,
+            "metrics": {
+              "outliers_handled": 13,
+              "outlier_threshold": 3.0
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          },
+          {
+            "name": "normalize",
+            "success": true,
+            "duration": 0.011492490768432617,
+            "metrics": {
+              "normalized_columns": 5,
+              "final_shape": [
+                1000,
+                5
+              ]
+            },
+            "retry_count": 0,
+            "timeout_exceeded": false,
+            "error": null
+          }
+        ]
+      },
+      "error": null,
+      "resource_violations": 0
+    }
+  ]
+}

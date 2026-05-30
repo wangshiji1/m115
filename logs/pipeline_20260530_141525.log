@@ -1,0 +1,4 @@
+2026-05-30 14:15:25,022 - pipeline - INFO - 添加任务: test_task
+2026-05-30 14:15:25,022 - pipeline - INFO - 开始顺序执行流水线
+2026-05-30 14:15:25,033 - pipeline - INFO - 开始执行任务: test_task
+2026-05-30 14:15:25,039 - pipeline - INFO - 任务 test_task 执行完成, 耗时: 0.01s

@@ -1,0 +1,6 @@
+2026-05-30 14:36:20,810 - [MainThread] - INFO - 开始执行阶段: load_data_streaming
+2026-05-30 14:36:20,833 - [MainThread] - INFO - 阶段 load_data_streaming 执行完成, 耗时: 0.02s
+2026-05-30 14:36:20,833 - [MainThread] - INFO - 开始执行阶段: process_streaming
+2026-05-30 14:36:20,881 - [MainThread] - INFO - 阶段 process_streaming 执行完成, 耗时: 0.05s
+2026-05-30 14:36:20,882 - [MainThread] - INFO - 开始执行阶段: save_streaming
+2026-05-30 14:36:20,882 - [MainThread] - INFO - 阶段 save_streaming 执行完成, 耗时: 0.00s

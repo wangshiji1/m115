@@ -1,0 +1,30 @@
+2026-05-30 15:07:10,573 - [MainThread] - task.limited_task - INFO - 开始执行阶段: load_data
+2026-05-30 15:07:10,584 - [MainThread] - task.limited_task - INFO - 任务 limited_task 获取资源配额
+2026-05-30 15:07:10,585 - [MainThread] - task.limited_task - INFO - 阶段 load_data 执行完成, 耗时: 0.01s
+2026-05-30 15:07:10,586 - [MainThread] - task.limited_task - INFO - 开始执行阶段: handle_missing
+2026-05-30 15:07:10,586 - [MainThread] - task.limited_task - INFO - 任务 limited_task 获取资源配额
+2026-05-30 15:07:10,589 - [MainThread] - task.limited_task - INFO - 阶段 handle_missing 执行完成, 耗时: 0.00s
+2026-05-30 15:07:10,589 - [MainThread] - task.limited_task - INFO - 开始执行阶段: remove_duplicates
+2026-05-30 15:07:10,590 - [MainThread] - task.limited_task - INFO - 任务 limited_task 获取资源配额
+2026-05-30 15:07:10,591 - [MainThread] - task.limited_task - INFO - 阶段 remove_duplicates 执行完成, 耗时: 0.00s
+2026-05-30 15:07:10,591 - [MainThread] - task.limited_task - INFO - 开始执行阶段: handle_outliers
+2026-05-30 15:07:10,591 - [MainThread] - task.limited_task - INFO - 任务 limited_task 获取资源配额
+2026-05-30 15:07:10,594 - [MainThread] - task.limited_task - INFO - 阶段 handle_outliers 执行完成, 耗时: 0.00s
+2026-05-30 15:07:10,594 - [MainThread] - task.limited_task - INFO - 开始执行阶段: normalize
+2026-05-30 15:07:10,595 - [MainThread] - task.limited_task - INFO - 任务 limited_task 获取资源配额
+2026-05-30 15:07:10,597 - [MainThread] - task.limited_task - INFO - 阶段 normalize 执行完成, 耗时: 0.00s
+2026-05-30 15:07:10,598 - [MainThread] - task.unlimited_task - INFO - 开始执行阶段: load_data
+2026-05-30 15:07:10,599 - [MainThread] - task.unlimited_task - INFO - 任务 unlimited_task 获取资源配额
+2026-05-30 15:07:10,600 - [MainThread] - task.unlimited_task - INFO - 阶段 load_data 执行完成, 耗时: 0.00s
+2026-05-30 15:07:10,600 - [MainThread] - task.unlimited_task - INFO - 开始执行阶段: handle_missing
+2026-05-30 15:07:10,600 - [MainThread] - task.unlimited_task - INFO - 任务 unlimited_task 获取资源配额
+2026-05-30 15:07:10,602 - [MainThread] - task.unlimited_task - INFO - 阶段 handle_missing 执行完成, 耗时: 0.00s
+2026-05-30 15:07:10,602 - [MainThread] - task.unlimited_task - INFO - 开始执行阶段: remove_duplicates
+2026-05-30 15:07:10,603 - [MainThread] - task.unlimited_task - INFO - 任务 unlimited_task 获取资源配额
+2026-05-30 15:07:10,605 - [MainThread] - task.unlimited_task - INFO - 阶段 remove_duplicates 执行完成, 耗时: 0.00s
+2026-05-30 15:07:10,606 - [MainThread] - task.unlimited_task - INFO - 开始执行阶段: handle_outliers
+2026-05-30 15:07:10,606 - [MainThread] - task.unlimited_task - INFO - 任务 unlimited_task 获取资源配额
+2026-05-30 15:07:10,609 - [MainThread] - task.unlimited_task - INFO - 阶段 handle_outliers 执行完成, 耗时: 0.00s
+2026-05-30 15:07:10,609 - [MainThread] - task.unlimited_task - INFO - 开始执行阶段: normalize
+2026-05-30 15:07:10,610 - [MainThread] - task.unlimited_task - INFO - 任务 unlimited_task 获取资源配额
+2026-05-30 15:07:10,613 - [MainThread] - task.unlimited_task - INFO - 阶段 normalize 执行完成, 耗时: 0.00s

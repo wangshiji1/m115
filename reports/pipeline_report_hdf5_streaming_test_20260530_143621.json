@@ -1,0 +1,86 @@
+{
+  "pipeline_name": "hdf5_streaming_test",
+  "start_time": "2026-05-30T14:36:20.794188",
+  "end_time": "2026-05-30T14:36:20.882079",
+  "total_duration": 0.0878915786743164,
+  "total_tasks": 1,
+  "successful_tasks": 1,
+  "failed_tasks": 0,
+  "resource_usage": {
+    "duration": 0.0878915786743164,
+    "samples_collected": 1,
+    "cpu": {
+      "avg": 0.0,
+      "max": 0.0,
+      "min": 0.0
+    },
+    "memory_percent": {
+      "avg": 88.3,
+      "max": 88.3,
+      "min": 88.3
+    },
+    "memory_mb": {
+      "avg": 28419.52734375,
+      "max": 28419.52734375,
+      "min": 28419.52734375
+    },
+    "disk_total_read_mb": 0.0625,
+    "disk_total_write_mb": 0.02734375,
+    "network_total_sent_mb": 0.00013637542724609375,
+    "network_total_recv_mb": 0.0
+  },
+  "task_results": [
+    {
+      "task_name": "hdf5_streaming",
+      "success": true,
+      "duration": 0.07279801368713379,
+      "summary": {
+        "task_name": "hdf5_streaming",
+        "total_stages": 3,
+        "successful_stages": 3,
+        "failed_stages": 0,
+        "total_duration": 0.07075262069702148,
+        "stage_details": [
+          {
+            "name": "load_data_streaming",
+            "success": true,
+            "duration": 0.023534774780273438,
+            "metrics": {
+              "mode": "streaming",
+              "file_type": "hdf5",
+              "total_rows_estimated": 50000,
+              "sample_columns": [
+                "col_0",
+                "col_1",
+                "col_2",
+                "col_3",
+                "col_4"
+              ]
+            }
+          },
+          {
+            "name": "process_streaming",
+            "success": true,
+            "duration": 0.04721784591674805,
+            "metrics": {
+              "total_processed": 50000,
+              "missing_filled": 0,
+              "outliers_handled": 650,
+              "chunks_processed": 5
+            }
+          },
+          {
+            "name": "save_streaming",
+            "success": true,
+            "duration": 0.0,
+            "metrics": {
+              "mode": "in_memory",
+              "rows": 50000
+            }
+          }
+        ]
+      },
+      "error": null
+    }
+  ]
+}

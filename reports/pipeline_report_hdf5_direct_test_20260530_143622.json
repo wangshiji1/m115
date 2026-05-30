@@ -1,0 +1,102 @@
+{
+  "pipeline_name": "hdf5_direct_test",
+  "start_time": "2026-05-30T14:36:21.822903",
+  "end_time": "2026-05-30T14:36:21.892004",
+  "total_duration": 0.06910037994384766,
+  "total_tasks": 1,
+  "successful_tasks": 1,
+  "failed_tasks": 0,
+  "resource_usage": {
+    "duration": 0.06910037994384766,
+    "samples_collected": 1,
+    "cpu": {
+      "avg": 0.0,
+      "max": 0.0,
+      "min": 0.0
+    },
+    "memory_percent": {
+      "avg": 88.3,
+      "max": 88.3,
+      "min": 88.3
+    },
+    "memory_mb": {
+      "avg": 28431.515625,
+      "max": 28431.515625,
+      "min": 28431.515625
+    },
+    "disk_total_read_mb": 0.0,
+    "disk_total_write_mb": 0.0,
+    "network_total_sent_mb": 5.14984130859375e-05,
+    "network_total_recv_mb": 0.0009183883666992188
+  },
+  "task_results": [
+    {
+      "task_name": "hdf5_direct",
+      "success": true,
+      "duration": 0.060131072998046875,
+      "summary": {
+        "task_name": "hdf5_direct",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.059111833572387695,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.014526605606079102,
+            "metrics": {
+              "rows": 50000,
+              "columns": 5,
+              "missing_values": 0,
+              "memory_mb": 2.29,
+              "load_mode": "hdf5_safe"
+            }
+          },
+          {
+            "name": "handle_missing",
+            "success": true,
+            "duration": 0.008627176284790039,
+            "metrics": {
+              "initial_missing": 0,
+              "final_missing": 0,
+              "filled_count": 0
+            }
+          },
+          {
+            "name": "remove_duplicates",
+            "success": true,
+            "duration": 0.013621091842651367,
+            "metrics": {
+              "initial_rows": 50000,
+              "final_rows": 50000,
+              "removed_duplicates": 0
+            }
+          },
+          {
+            "name": "handle_outliers",
+            "success": true,
+            "duration": 0.010985374450683594,
+            "metrics": {
+              "outliers_handled": 651,
+              "outlier_threshold": 3.0
+            }
+          },
+          {
+            "name": "normalize",
+            "success": true,
+            "duration": 0.011351585388183594,
+            "metrics": {
+              "normalized_columns": 5,
+              "final_shape": [
+                50000,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "pipeline_name": "demo_pipeline",
+  "start_time": "2026-05-30T14:15:16.372306",
+  "end_time": "2026-05-30T14:15:16.402379",
+  "total_duration": 0.03007340431213379,
+  "total_tasks": 4,
+  "successful_tasks": 1,
+  "failed_tasks": 3,
+  "resource_usage": {
+    "duration": 0.03007340431213379,
+    "samples_collected": 1,
+    "cpu": {
+      "avg": 0.0,
+      "max": 0.0,
+      "min": 0.0
+    },
+    "memory_percent": {
+      "avg": 76.1,
+      "max": 76.1,
+      "min": 76.1
+    },
+    "memory_mb": {
+      "avg": 24498.86328125,
+      "max": 24498.86328125,
+      "min": 24498.86328125
+    },
+    "disk_total_read_mb": 0.0,
+    "disk_total_write_mb": 0.0,
+    "network_total_sent_mb": 0.0,
+    "network_total_recv_mb": 0.0
+  },
+  "task_results": [
+    {
+      "task_name": "data_cleaning_1",
+      "success": true,
+      "duration": 0.017000436782836914,
+      "summary": {
+        "task_name": "data_cleaning_1",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.017000436782836914,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.00402522087097168,
+            "metrics": {
+              "rows": 1000,
+              "columns": 5,
+              "missing_values": 

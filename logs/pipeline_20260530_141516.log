@@ -1,0 +1,16 @@
+2026-05-30 14:15:16,370 - pipeline - INFO - 添加任务: data_cleaning_1
+2026-05-30 14:15:16,370 - pipeline - INFO - 添加任务: feature_extraction_1
+2026-05-30 14:15:16,370 - pipeline - INFO - 添加任务: numerical_computation_1
+2026-05-30 14:15:16,370 - pipeline - INFO - 添加任务: visualization_1
+2026-05-30 14:15:16,371 - pipeline - INFO - 开始顺序执行流水线
+2026-05-30 14:15:16,383 - pipeline - INFO - 开始执行任务: data_cleaning_1
+2026-05-30 14:15:16,400 - pipeline - INFO - 任务 data_cleaning_1 执行完成, 耗时: 0.02s
+2026-05-30 14:15:16,400 - pipeline - INFO - 开始执行任务: feature_extraction_1
+2026-05-30 14:15:16,400 - pipeline - ERROR - 任务 feature_extraction_1 执行失败: 阶段 statistical_features 执行失败: 'NoneType' object has no attribute 'copy'
+2026-05-30 14:15:16,400 - pipeline - ERROR - 任务 feature_extraction_1 执行失败: 阶段 statistical_features 执行失败: 'NoneType' object has no attribute 'copy'
+2026-05-30 14:15:16,400 - pipeline - INFO - 开始执行任务: numerical_computation_1
+2026-05-30 14:15:16,401 - pipeline - ERROR - 任务 numerical_computation_1 执行失败: 阶段 descriptive_stats 执行失败: 'NoneType' object has no attribute 'copy'
+2026-05-30 14:15:16,401 - pipeline - ERROR - 任务 numerical_computation_1 执行失败: 阶段 descriptive_stats 执行失败: 'NoneType' object has no attribute 'copy'
+2026-05-30 14:15:16,402 - pipeline - INFO - 开始执行任务: visualization_1
+2026-05-30 14:15:16,402 - pipeline - ERROR - 任务 visualization_1 执行失败: 阶段 distribution_plots 执行失败: 'NoneType' object has no attribute 'select_dtypes'
+2026-05-30 14:15:16,402 - pipeline - ERROR - 任务 visualization_1 执行失败: 阶段 distribution_plots 执行失败: 'NoneType' object has no attribute 'select_dtypes'

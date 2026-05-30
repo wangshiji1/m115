@@ -1,0 +1,73 @@
+{
+  "pipeline_name": "hdf5_streaming_test",
+  "start_time": "2026-05-30T14:35:49.457569",
+  "end_time": "2026-05-30T14:35:49.470221",
+  "total_duration": 0.012651920318603516,
+  "total_tasks": 1,
+  "successful_tasks": 1,
+  "failed_tasks": 0,
+  "resource_usage": {
+    "duration": 0.012651920318603516,
+    "samples_collected": 1,
+    "cpu": {
+      "avg": 0.0,
+      "max": 0.0,
+      "min": 0.0
+    },
+    "memory_percent": {
+      "avg": 86.2,
+      "max": 86.2,
+      "min": 86.2
+    },
+    "memory_mb": {
+      "avg": 27757.8125,
+      "max": 27757.8125,
+      "min": 27757.8125
+    },
+    "disk_total_read_mb": 0.0,
+    "disk_total_write_mb": 0.0,
+    "network_total_sent_mb": 0.0,
+    "network_total_recv_mb": 0.0020914077758789062
+  },
+  "task_results": [
+    {
+      "task_name": "hdf5_streaming",
+      "success": true,
+      "duration": 0.000568389892578125,
+      "summary": {
+        "task_name": "hdf5_streaming",
+        "total_stages": 3,
+        "successful_stages": 3,
+        "failed_stages": 0,
+        "total_duration": 0.000568389892578125,
+        "stage_details": [
+          {
+            "name": "load_data_streaming",
+            "success": true,
+            "duration": 0.000568389892578125,
+            "metrics": {
+              "mode": "passthrough"
+            }
+          },
+          {
+            "name": "process_streaming",
+            "success": true,
+            "duration": 0.0,
+            "metrics": {
+              "mode": "passthrough"
+            }
+          },
+          {
+            "name": "save_streaming",
+            "success": true,
+            "duration": 0.0,
+            "metrics": {
+              "mode": "passthrough"
+            }
+          }
+        ]
+      },
+      "error": null
+    }
+  ]
+}

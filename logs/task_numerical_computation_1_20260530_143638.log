@@ -1,0 +1,8 @@
+2026-05-30 14:36:39,020 - [ThreadPoolExecutor-0_0] - INFO - 开始执行阶段: descriptive_stats
+2026-05-30 14:36:39,023 - [ThreadPoolExecutor-0_0] - INFO - 阶段 descriptive_stats 执行完成, 耗时: 0.00s
+2026-05-30 14:36:39,023 - [ThreadPoolExecutor-0_0] - INFO - 开始执行阶段: correlation_analysis
+2026-05-30 14:36:39,025 - [ThreadPoolExecutor-0_0] - INFO - 阶段 correlation_analysis 执行完成, 耗时: 0.00s
+2026-05-30 14:36:39,026 - [ThreadPoolExecutor-0_0] - INFO - 开始执行阶段: matrix_operations
+2026-05-30 14:36:39,026 - [ThreadPoolExecutor-0_0] - INFO - 阶段 matrix_operations 执行完成, 耗时: 0.00s
+2026-05-30 14:36:39,027 - [ThreadPoolExecutor-0_0] - INFO - 开始执行阶段: aggregation
+2026-05-30 14:36:39,030 - [ThreadPoolExecutor-0_0] - INFO - 阶段 aggregation 执行完成, 耗时: 0.00s

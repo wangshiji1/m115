@@ -1,0 +1,50 @@
+2026-05-30 14:36:38,950 - [MainThread] - pipeline - INFO - 添加任务: data_cleaning_1
+2026-05-30 14:36:38,959 - [MainThread] - pipeline - INFO - 添加任务: feature_extraction_1
+2026-05-30 14:36:38,960 - [MainThread] - pipeline - INFO - 添加任务: numerical_computation_1
+2026-05-30 14:36:38,960 - [MainThread] - pipeline - INFO - 添加任务: visualization_1
+2026-05-30 14:36:38,961 - [MainThread] - pipeline - INFO - 开始并行执行流水线, 最大并行数: 2
+2026-05-30 14:36:38,977 - [ThreadPoolExecutor-0_0] - pipeline - INFO - 开始执行任务: data_cleaning_1
+2026-05-30 14:36:38,977 - [ThreadPoolExecutor-0_0] - task.data_cleaning_1 - INFO - 开始执行阶段: load_data
+2026-05-30 14:36:38,977 - [ThreadPoolExecutor-0_1] - pipeline - INFO - 开始执行任务: feature_extraction_1
+2026-05-30 14:36:38,977 - [ThreadPoolExecutor-0_1] - task.feature_extraction_1 - INFO - 开始执行阶段: statistical_features
+2026-05-30 14:36:38,980 - [ThreadPoolExecutor-0_0] - task.data_cleaning_1 - INFO - 阶段 load_data 执行完成, 耗时: 0.00s
+2026-05-30 14:36:38,980 - [ThreadPoolExecutor-0_0] - task.data_cleaning_1 - INFO - 开始执行阶段: handle_missing
+2026-05-30 14:36:38,987 - [ThreadPoolExecutor-0_0] - task.data_cleaning_1 - INFO - 阶段 handle_missing 执行完成, 耗时: 0.01s
+2026-05-30 14:36:38,987 - [ThreadPoolExecutor-0_0] - task.data_cleaning_1 - INFO - 开始执行阶段: remove_duplicates
+2026-05-30 14:36:38,993 - [ThreadPoolExecutor-0_1] - task.feature_extraction_1 - INFO - 阶段 statistical_features 执行完成, 耗时: 0.02s
+2026-05-30 14:36:38,994 - [ThreadPoolExecutor-0_1] - task.feature_extraction_1 - INFO - 开始执行阶段: polynomial_features
+2026-05-30 14:36:38,994 - [ThreadPoolExecutor-0_0] - task.data_cleaning_1 - INFO - 阶段 remove_duplicates 执行完成, 耗时: 0.01s
+2026-05-30 14:36:38,994 - [ThreadPoolExecutor-0_0] - task.data_cleaning_1 - INFO - 开始执行阶段: handle_outliers
+2026-05-30 14:36:39,000 - [ThreadPoolExecutor-0_1] - task.feature_extraction_1 - INFO - 阶段 polynomial_features 执行完成, 耗时: 0.01s
+2026-05-30 14:36:39,000 - [ThreadPoolExecutor-0_1] - task.feature_extraction_1 - INFO - 开始执行阶段: interaction_features
+2026-05-30 14:36:39,004 - [ThreadPoolExecutor-0_0] - task.data_cleaning_1 - INFO - 阶段 handle_outliers 执行完成, 耗时: 0.01s
+2026-05-30 14:36:39,004 - [ThreadPoolExecutor-0_0] - task.data_cleaning_1 - INFO - 开始执行阶段: normalize
+2026-05-30 14:36:39,020 - [ThreadPoolExecutor-0_0] - task.data_cleaning_1 - INFO - 阶段 normalize 执行完成, 耗时: 0.02s
+2026-05-30 14:36:39,020 - [ThreadPoolExecutor-0_0] - pipeline - INFO - 任务 data_cleaning_1 执行完成, 耗时: 0.04s
+2026-05-30 14:36:39,020 - [ThreadPoolExecutor-0_0] - pipeline - INFO - 开始执行任务: numerical_computation_1
+2026-05-30 14:36:39,020 - [ThreadPoolExecutor-0_0] - task.numerical_computation_1 - INFO - 开始执行阶段: descriptive_stats
+2026-05-30 14:36:39,023 - [ThreadPoolExecutor-0_0] - task.numerical_computation_1 - INFO - 阶段 descriptive_stats 执行完成, 耗时: 0.00s
+2026-05-30 14:36:39,023 - [ThreadPoolExecutor-0_0] - task.numerical_computation_1 - INFO - 开始执行阶段: correlation_analysis
+2026-05-30 14:36:39,025 - [ThreadPoolExecutor-0_0] - task.numerical_computation_1 - INFO - 阶段 correlation_analysis 执行完成, 耗时: 0.00s
+2026-05-30 14:36:39,026 - [ThreadPoolExecutor-0_0] - task.numerical_computation_1 - INFO - 开始执行阶段: matrix_operations
+2026-05-30 14:36:39,026 - [ThreadPoolExecutor-0_0] - task.numerical_computation_1 - INFO - 阶段 matrix_operations 执行完成, 耗时: 0.00s
+2026-05-30 14:36:39,027 - [ThreadPoolExecutor-0_0] - task.numerical_computation_1 - INFO - 开始执行阶段: aggregation
+2026-05-30 14:36:39,030 - [ThreadPoolExecutor-0_0] - task.numerical_computation_1 - INFO - 阶段 aggregation 执行完成, 耗时: 0.00s
+2026-05-30 14:36:39,031 - [ThreadPoolExecutor-0_0] - pipeline - INFO - 任务 numerical_computation_1 执行完成, 耗时: 0.01s
+2026-05-30 14:36:39,031 - [ThreadPoolExecutor-0_0] - pipeline - INFO - 开始执行任务: visualization_1
+2026-05-30 14:36:39,031 - [ThreadPoolExecutor-0_0] - task.visualization_1 - INFO - 开始执行阶段: setup_style
+2026-05-30 14:36:39,032 - [ThreadPoolExecutor-0_0] - task.visualization_1 - INFO - 阶段 setup_style 执行完成, 耗时: 0.00s
+2026-05-30 14:36:39,033 - [ThreadPoolExecutor-0_0] - task.visualization_1 - INFO - 开始执行阶段: distribution_plots
+2026-05-30 14:36:40,171 - [ThreadPoolExecutor-0_0] - task.visualization_1 - INFO - 阶段 distribution_plots 执行完成, 耗时: 1.14s
+2026-05-30 14:36:40,171 - [ThreadPoolExecutor-0_0] - task.visualization_1 - INFO - 开始执行阶段: correlation_plots
+2026-05-30 14:36:40,566 - [ThreadPoolExecutor-0_0] - task.visualization_1 - INFO - 阶段 correlation_plots 执行完成, 耗时: 0.39s
+2026-05-30 14:36:40,566 - [ThreadPoolExecutor-0_0] - task.visualization_1 - INFO - 开始执行阶段: relationship_plots
+2026-05-30 14:36:41,263 - [ThreadPoolExecutor-0_0] - task.visualization_1 - INFO - 阶段 relationship_plots 执行完成, 耗时: 0.70s
+2026-05-30 14:36:41,263 - [ThreadPoolExecutor-0_0] - task.visualization_1 - INFO - 开始执行阶段: summary_plots
+2026-05-30 14:36:46,573 - [ThreadPoolExecutor-0_0] - task.visualization_1 - INFO - 阶段 summary_plots 执行完成, 耗时: 5.31s
+2026-05-30 14:36:46,573 - [ThreadPoolExecutor-0_0] - pipeline - INFO - 任务 visualization_1 执行完成, 耗时: 7.54s
+2026-05-30 14:36:48,082 - [ThreadPoolExecutor-0_1] - task.feature_extraction_1 - INFO - 阶段 interaction_features 执行完成, 耗时: 9.08s
+2026-05-30 14:36:48,082 - [ThreadPoolExecutor-0_1] - task.feature_extraction_1 - INFO - 开始执行阶段: rolling_features
+2026-05-30 14:36:48,152 - [ThreadPoolExecutor-0_1] - task.feature_extraction_1 - INFO - 阶段 rolling_features 执行完成, 耗时: 0.07s
+2026-05-30 14:36:48,152 - [ThreadPoolExecutor-0_1] - pipeline - INFO - 任务 feature_extraction_1 执行完成, 耗时: 9.18s
+2026-05-30 14:36:49,083 - [MainThread] - pipeline - INFO - 任务报告已生成: reports\pipeline_report_demo_pipeline_20260530_143649.html

@@ -1,0 +1,100 @@
+{
+  "pipeline_name": "test",
+  "start_time": "2026-05-30T14:15:59.128832",
+  "end_time": "2026-05-30T14:15:59.148681",
+  "total_duration": 0.019849538803100586,
+  "total_tasks": 1,
+  "successful_tasks": 1,
+  "failed_tasks": 0,
+  "resource_usage": {
+    "duration": 0.019849538803100586,
+    "samples_collected": 1,
+    "cpu": {
+      "avg": 0.0,
+      "max": 0.0,
+      "min": 0.0
+    },
+    "memory_percent": {
+      "avg": 75.7,
+      "max": 75.7,
+      "min": 75.7
+    },
+    "memory_mb": {
+      "avg": 24368.046875,
+      "max": 24368.046875,
+      "min": 24368.046875
+    },
+    "disk_total_read_mb": 0.0,
+    "disk_total_write_mb": 0.00390625,
+    "network_total_sent_mb": 0.0,
+    "network_total_recv_mb": 0.0
+  },
+  "task_results": [
+    {
+      "task_name": "test_task",
+      "success": true,
+      "duration": 0.00806879997253418,
+      "summary": {
+        "task_name": "test_task",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.00806879997253418,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.0,
+            "metrics": {
+              "rows": 1000,
+              "columns": 5,
+              "missing_values": 0
+            }
+          },
+          {
+            "name": "handle_missing",
+            "success": true,
+            "duration": 0.002534151077270508,
+            "metrics": {
+              "initial_missing": 0,
+              "final_missing": 0,
+              "filled_count": 0
+            }
+          },
+          {
+            "name": "remove_duplicates",
+            "success": true,
+            "duration": 0.0,
+            "metrics": {
+              "initial_rows": 1000,
+              "final_rows": 1000,
+              "removed_duplicates": 0
+            }
+          },
+          {
+            "name": "handle_outliers",
+            "success": true,
+            "duration": 0.004017353057861328,
+            "metrics": {
+              "outliers_handled": 13,
+              "outlier_threshold": 3.0
+            }
+          },
+          {
+            "name": "normalize",
+            "success": true,
+            "duration": 0.0015172958374023438,
+            "metrics": {
+              "normalized_columns": 5,
+              "final_shape": [
+                1000,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      "error": null
+    }
+  ]
+}

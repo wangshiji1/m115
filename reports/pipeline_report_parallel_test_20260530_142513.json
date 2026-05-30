@@ -1,0 +1,238 @@
+{
+  "pipeline_name": "parallel_test",
+  "start_time": "2026-05-30T14:25:12.881601",
+  "end_time": "2026-05-30T14:25:12.921356",
+  "total_duration": 0.03975510597229004,
+  "total_tasks": 3,
+  "successful_tasks": 3,
+  "failed_tasks": 0,
+  "resource_usage": {
+    "duration": 0.03975510597229004,
+    "samples_collected": 1,
+    "cpu": {
+      "avg": 0.0,
+      "max": 0.0,
+      "min": 0.0
+    },
+    "memory_percent": {
+      "avg": 78.3,
+      "max": 78.3,
+      "min": 78.3
+    },
+    "memory_mb": {
+      "avg": 25204.578125,
+      "max": 25204.578125,
+      "min": 25204.578125
+    },
+    "disk_total_read_mb": 0.0,
+    "disk_total_write_mb": 0.0,
+    "network_total_sent_mb": 0.0,
+    "network_total_recv_mb": 0.0
+  },
+  "task_results": [
+    {
+      "task_name": "parallel_task_0",
+      "success": true,
+      "duration": 0.02576279640197754,
+      "summary": {
+        "task_name": "parallel_task_0",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.024735689163208008,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.0020012855529785156,
+            "metrics": {
+              "rows": 1000,
+              "columns": 5,
+              "missing_values": 0,
+              "memory_mb": 0.04,
+              "load_mode": "generated"
+            }
+          },
+          {
+            "name": "handle_missing",
+            "success": true,
+            "duration": 0.00457453727722168,
+            "metrics": {
+              "initial_missing": 0,
+              "final_missing": 0,
+              "filled_count": 0
+            }
+          },
+          {
+            "name": "remove_duplicates",
+            "success": true,
+            "duration": 0.0051479339599609375,
+            "metrics": {
+              "initial_rows": 1000,
+              "final_rows": 1000,
+              "removed_duplicates": 0
+            }
+          },
+          {
+            "name": "handle_outliers",
+            "success": true,
+            "duration": 0.009880542755126953,
+            "metrics": {
+              "outliers_handled": 20,
+              "outlier_threshold": 3.0
+            }
+          },
+          {
+            "name": "normalize",
+            "success": true,
+            "duration": 0.003131389617919922,
+            "metrics": {
+              "normalized_columns": 5,
+              "final_shape": [
+                1000,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "task_name": "parallel_task_1",
+      "success": true,
+      "duration": 0.028284788131713867,
+      "summary": {
+        "task_name": "parallel_task_1",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.025237560272216797,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.0009980201721191406,
+            "metrics": {
+              "rows": 1000,
+              "columns": 5,
+              "missing_values": 0,
+              "memory_mb": 0.04,
+              "load_mode": "generated"
+            }
+          },
+          {
+            "name": "handle_missing",
+            "success": true,
+            "duration": 0.00771021842956543,
+            "metrics": {
+              "initial_missing": 0,
+              "final_missing": 0,
+              "filled_count": 0
+            }
+          },
+          {
+            "name": "remove_duplicates",
+            "success": true,
+            "duration": 0.004488468170166016,
+            "metrics": {
+              "initial_rows": 1000,
+              "final_rows": 1000,
+              "removed_duplicates": 0
+            }
+          },
+          {
+            "name": "handle_outliers",
+            "success": true,
+            "duration": 0.010535717010498047,
+            "metrics": {
+              "outliers_handled": 17,
+              "outlier_threshold": 3.0
+            }
+          },
+          {
+            "name": "normalize",
+            "success": true,
+            "duration": 0.001505136489868164,
+            "metrics": {
+              "normalized_columns": 5,
+              "final_shape": [
+                1000,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "task_name": "parallel_task_2",
+      "success": true,
+      "duration": 0.028283357620239258,
+      "summary": {
+        "task_name": "parallel_task_2",
+        "total_stages": 5,
+        "successful_stages": 5,
+        "failed_stages": 0,
+        "total_duration": 0.025252342224121094,
+        "stage_details": [
+          {
+            "name": "load_data",
+            "success": true,
+            "duration": 0.004563570022583008,
+            "metrics": {
+              "rows": 1000,
+              "columns": 5,
+              "missing_values": 0,
+              "memory_mb": 0.04,
+              "load_mode": "generated"
+            }
+          },
+          {
+            "name": "handle_missing",
+            "success": true,
+            "duration": 0.0031332969665527344,
+            "metrics": {
+              "initial_missing": 0,
+              "final_missing": 0,
+              "filled_count": 0
+            }
+          },
+          {
+            "name": "remove_duplicates",
+            "success": true,
+            "duration": 0.0034825801849365234,
+            "metrics": {
+              "initial_rows": 1000,
+              "final_rows": 1000,
+              "removed_duplicates": 0
+            }
+          },
+          {
+            "name": "handle_outliers",
+            "success": true,
+            "duration": 0.012054204940795898,
+            "metrics": {
+              "outliers_handled": 15,
+              "outlier_threshold": 3.0
+            }
+          },
+          {
+            "name": "normalize",
+            "success": true,
+            "duration": 0.0020186901092529297,
+            "metrics": {
+              "normalized_columns": 5,
+              "final_shape": [
+                1000,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      "error": null
+    }
+  ]
+}

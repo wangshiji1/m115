@@ -1,0 +1,10 @@
+2026-05-30 14:35:50,492 - [MainThread] - INFO - 开始执行阶段: load_data
+2026-05-30 14:35:50,494 - [MainThread] - INFO - 阶段 load_data 执行完成, 耗时: 0.00s
+2026-05-30 14:35:50,494 - [MainThread] - INFO - 开始执行阶段: handle_missing
+2026-05-30 14:35:50,496 - [MainThread] - INFO - 阶段 handle_missing 执行完成, 耗时: 0.00s
+2026-05-30 14:35:50,496 - [MainThread] - INFO - 开始执行阶段: remove_duplicates
+2026-05-30 14:35:50,497 - [MainThread] - INFO - 阶段 remove_duplicates 执行完成, 耗时: 0.00s
+2026-05-30 14:35:50,497 - [MainThread] - INFO - 开始执行阶段: handle_outliers
+2026-05-30 14:35:50,500 - [MainThread] - INFO - 阶段 handle_outliers 执行完成, 耗时: 0.00s
+2026-05-30 14:35:50,501 - [MainThread] - INFO - 开始执行阶段: normalize
+2026-05-30 14:35:50,504 - [MainThread] - INFO - 阶段 normalize 执行完成, 耗时: 0.00s

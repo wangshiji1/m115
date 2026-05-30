@@ -1,0 +1,20 @@
+2026-05-30 15:07:07,488 - [MainThread] - pipeline - INFO - 添加任务: basic_task
+2026-05-30 15:07:07,488 - [MainThread] - pipeline - INFO - 开始顺序执行流水线
+2026-05-30 15:07:07,499 - [MainThread] - pipeline - INFO - 开始执行任务: basic_task
+2026-05-30 15:07:07,499 - [MainThread] - task.basic_task - INFO - 开始执行阶段: load_data
+2026-05-30 15:07:07,499 - [MainThread] - task.basic_task - INFO - 任务 basic_task 获取资源配额
+2026-05-30 15:07:07,500 - [MainThread] - task.basic_task - INFO - 阶段 load_data 执行完成, 耗时: 0.00s
+2026-05-30 15:07:07,501 - [MainThread] - task.basic_task - INFO - 开始执行阶段: handle_missing
+2026-05-30 15:07:07,501 - [MainThread] - task.basic_task - INFO - 任务 basic_task 获取资源配额
+2026-05-30 15:07:07,502 - [MainThread] - task.basic_task - INFO - 阶段 handle_missing 执行完成, 耗时: 0.00s
+2026-05-30 15:07:07,503 - [MainThread] - task.basic_task - INFO - 开始执行阶段: remove_duplicates
+2026-05-30 15:07:07,503 - [MainThread] - task.basic_task - INFO - 任务 basic_task 获取资源配额
+2026-05-30 15:07:07,506 - [MainThread] - task.basic_task - INFO - 阶段 remove_duplicates 执行完成, 耗时: 0.00s
+2026-05-30 15:07:07,506 - [MainThread] - task.basic_task - INFO - 开始执行阶段: handle_outliers
+2026-05-30 15:07:07,506 - [MainThread] - task.basic_task - INFO - 任务 basic_task 获取资源配额
+2026-05-30 15:07:07,509 - [MainThread] - task.basic_task - INFO - 阶段 handle_outliers 执行完成, 耗时: 0.00s
+2026-05-30 15:07:07,509 - [MainThread] - task.basic_task - INFO - 开始执行阶段: normalize
+2026-05-30 15:07:07,509 - [MainThread] - task.basic_task - INFO - 任务 basic_task 获取资源配额
+2026-05-30 15:07:07,511 - [MainThread] - task.basic_task - INFO - 阶段 normalize 执行完成, 耗时: 0.00s
+2026-05-30 15:07:07,511 - [MainThread] - pipeline - INFO - 任务 basic_task 执行完成, 耗时: 0.01s
+2026-05-30 15:07:08,510 - [MainThread] - pipeline - INFO - 任务报告已生成: reports\pipeline_report_basic_test_20260530_150708.html
